@@ -3,114 +3,234 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>AI AppAdvice: Grow Your Videos, App or AI Agent Without a Big Ad Budget</title>
-<meta name="claude:search" content="Landing page for AI AppAdvice, a low-cost growth platform for content creators, app developers, AI agent builders and website owners in the USA. Offers hashtag and keyword tools, app and AI agent listings, video editing tools and promotion campaigns. Bold, simple, mobile-first sales page with pricing and FAQ.">
+<title>AI AppAdvice: Get More People to See Your Video, App or Website</title>
+<meta name="claude:search" content="Simple English and Spanish landing page for AI AppAdvice, a low-cost tool that helps creators, app makers and website owners in the USA get seen. Shows three easy steps, a phone preview, prices and FAQ. Big buttons, plain words, mobile first.">
 <style>
-:root{--bg:#f7f8fb;--card:#fff;--text:#0f1722;--muted:#556070;--line:#e3e7ee;--accent:#ff5a1f;--accent2:#0e2230;--soft:#fff0e9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1219;--card:#121c26;--text:#eef2f7;--muted:#9fb0c2;--line:#223040;--accent:#ff7a45;--accent2:#07121b;--soft:#2a1a12}}
-:root[data-theme="dark"]{--bg:#0b1219;--card:#121c26;--text:#eef2f7;--muted:#9fb0c2;--line:#223040;--accent:#ff7a45;--accent2:#07121b;--soft:#2a1a12}
+:root{--bg:#f6f8fb;--card:#fff;--text:#0f1722;--muted:#4f5b6b;--line:#e2e7ee;--accent:#ff5a1f;--navy:#0e2230;--soft:#fff0e9;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1219;--card:#121c26;--text:#eef2f7;--muted:#a3b3c4;--line:#223040;--accent:#ff7a45;--navy:#07121b;--soft:#2a1a12}}
+:root[data-theme="dark"]{--bg:#0b1219;--card:#121c26;--text:#eef2f7;--muted:#a3b3c4;--line:#223040;--accent:#ff7a45;--navy:#07121b;--soft:#2a1a12}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:84px}
+body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding-bottom:90px}
 .w{max-width:1000px;margin:0 auto;padding:0 20px}
-.top{padding:18px 0;font-weight:800;letter-spacing:-.01em}.top span{color:var(--accent)}
-.hero{background:linear-gradient(160deg,#0e2230,#173b52);color:#fff;padding:36px 0 56px;border-radius:0 0 28px 28px}
-.hero .top{color:#fff}
+.hero{background:linear-gradient(160deg,#0e2230,#1b4a66);color:#fff;padding:20px 0 32px;border-radius:0 0 28px 28px}
+.nav{display:flex;justify-content:space-between;align-items:center;margin-bottom:22px}
+.logo{font-weight:800}.logo span{color:#ff7a45}
+.lang{display:flex;flex-wrap:wrap;gap:6px;justify-content:flex-end}
+html[dir=rtl] .fl,html[dir=rtl] .opt,html[dir=rtl] .fine{text-align:right}
+.lang button{background:transparent;border:1px solid #5f7e94;color:#fff;border-radius:999px;padding:5px 12px;font:inherit;font-size:.85rem;cursor:pointer}
+.lang button.on{background:#fff;color:#0e2230}
+.hr{display:grid;grid-template-columns:1.2fr .8fr;gap:28px;align-items:center}
+@media(max-width:760px){.hr{grid-template-columns:1fr}}
 h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:14px 0;letter-spacing:-.03em;max-width:780px}
-.hero p{color:#cfe0ee;max-width:620px;font-size:1.1rem;margin:0 0 24px}
-.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;padding:15px 28px;border-radius:999px;font-size:1.05rem;box-shadow:0 8px 24px rgba(255,90,31,.35)}
-.btn:hover{opacity:.92}
-.trust{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:20px;font-size:.92rem;color:#cfe0ee}
+.hero p{color:#d3e3f0;font-size:1.15rem;margin:0 0 22px}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;font-weight:800;padding:16px 30px;border-radius:999px;font-size:1.1rem;box-shadow:0 8px 24px rgba(255,90,31,.35);border:0;cursor:pointer;font-family:inherit}
+.ticks{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:18px;font-size:.95rem;color:#d3e3f0}
+.phone{justify-self:center;width:240px;background:#fff;border-radius:32px;padding:14px;color:#0f1722;box-shadow:0 20px 50px rgba(0,0,0,.35)}
+.scr{background:#0e2230;border-radius:20px;height:110px;display:grid;place-items:center;font-size:2.4rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0}
+.chips i{font-style:normal;background:#fff0e9;color:#c2410c;font-weight:700;font-size:.78rem;padding:3px 9px;border-radius:999px}
+.pb{background:#ff5a1f;color:#fff;text-align:center;font-weight:800;padding:10px;border-radius:999px;font-size:.95rem}
+.cap{font-size:.8rem;color:#64707f;margin:0 0 4px}
 section{padding:44px 0}
-h2{font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.2;margin:0 0 8px;letter-spacing:-.02em}
+h2{font-size:clamp(1.6rem,4.5vw,2.2rem);line-height:1.15;margin:0 0 8px;letter-spacing:-.02em}
 .sub{color:var(--muted);margin:0 0 24px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
-.card h3{margin:6px 0;font-size:1.1rem}.card p{margin:0;color:var(--muted);font-size:.97rem}
-.ic{font-size:1.8rem}
-.step{display:flex;gap:14px;align-items:flex-start}
-.n{flex:none;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
-.price{font-size:2rem;font-weight:800;letter-spacing:-.02em}.price small{font-size:.9rem;font-weight:500;color:var(--muted)}
-.pop{border:2px solid var(--accent);background:var(--soft)}
+.pick{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:18px}
+@media(max-width:640px){.pick{grid-template-columns:1fr}}
+.pick button{background:var(--card);color:var(--text);border:2px solid var(--line);border-radius:18px;padding:16px;font:inherit;font-weight:700;cursor:pointer;text-align:left}
+.pick button span{display:block;font-size:2rem}
+.pick button.on{border-color:var(--accent);background:var(--soft)}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px}
+.st{display:flex;gap:14px;align-items:center;padding:12px 0;border-top:1px solid var(--line);font-size:1.15rem;font-weight:600}
+.st:first-of-type{border-top:0}
+.n{flex:none;width:40px;height:40px;border-radius:50%;background:var(--accent);color:#fff;font-weight:800;display:grid;place-items:center}
+.pr{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px;margin-top:14px;padding-top:18px;border-top:2px dashed var(--line)}
+.pr b{font-size:2rem;letter-spacing:-.02em}.pr small{color:var(--muted);font-size:1rem}
+.free{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px;margin-top:14px;font-weight:600}
+.fl{list-style:none;margin:14px 0 0;padding:0;text-align:left;display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:8px 18px;font-weight:500;font-size:1rem}
+.free b{font-size:1.2rem}
+.three{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.opt{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:24px;display:flex;flex-direction:column}
+.opt .ic{font-size:2.8rem;line-height:1}
+.opt h3{margin:8px 0 12px;font-size:1.3rem;line-height:1.25}
+.opt .st{font-size:1rem;padding:10px 0}
+.opt .n{width:34px;height:34px}
+.opt .pr{margin:12px 0 16px}
+.opt .btn{margin-top:auto;text-align:center}
+.strip{display:flex;flex-wrap:wrap;gap:8px 22px;justify-content:center;padding:20px 0 0;font-size:.92rem;color:var(--muted);font-weight:600}
+.lnk{background:#eef2f7;border-radius:999px;padding:7px 12px;font-size:.78rem;color:#4f5b6b;margin-bottom:10px;font-weight:600}
+@keyframes pop{0%,8%{opacity:0;transform:translateY(8px)}22%,88%{opacity:1;transform:none}100%{opacity:0}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+.chips i{animation:pop 6s infinite}
+.chips i:nth-child(2){animation-delay:.5s}.chips i:nth-child(3){animation-delay:1s}.chips i:nth-child(4){animation-delay:1.5s}
+.pb{animation:pulse 1.6s infinite}
+@media (prefers-reduced-motion:reduce){.chips i,.pb{animation:none}}
+.gain{display:inline-block;background:rgba(255,122,69,.16);color:#ffb08a;border:1px solid rgba(255,122,69,.4);border-radius:14px;padding:8px 14px;font-weight:700;font-size:1.05rem;margin-bottom:6px}
+header+div+section{padding-top:18px}
+@media(max-width:760px){.phone,header+div,.ticks{display:none}.hero p{font-size:1rem;margin-bottom:16px}h1{font-size:1.9rem;margin:8px 0}.gain{font-size:.95rem}.nav{margin-bottom:10px}}
 details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;margin-bottom:10px}
-summary{font-weight:700;cursor:pointer}
-details p{margin:8px 0 0;color:var(--muted)}
-.cta{background:var(--accent2);color:#fff;text-align:center;border-radius:24px;padding:40px 20px}
-.cta p{color:#cfe0ee}
-.fine{font-size:.82rem;color:var(--muted);padding:24px 0 8px}
-.fine a{color:var(--muted)}
+summary{font-weight:700;cursor:pointer}details p{white-space:pre-line;margin:8px 0 0;color:var(--muted)}
+.cta{background:var(--navy);color:#fff;text-align:center;border-radius:26px;padding:40px 20px}
+.cta p{color:#d3e3f0}
+.fine{font-size:.82rem;color:var(--muted);padding:22px 0 6px}.fine a{color:var(--muted)}
 .bar{position:fixed;left:0;right:0;bottom:0;z-index:10;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center;padding:10px 20px calc(10px + env(safe-area-inset-bottom,0px))}
-.bar .btn{width:100%;max-width:440px;text-align:center;padding:13px}
+.bar .btn{width:100%;max-width:460px;text-align:center;padding:14px}
 </style>
 </head>
 <body>
 <header class="hero"><div class="w">
-  <div class="top">AI <span>AppAdvice</span></div>
-  <h1>Get your videos, app or AI agent seen, without a big ad budget.</h1>
-  <p>Smart hashtags and keywords, store and agent listings, and promotion campaigns in one simple tool. Start free. Upgrade only when you are ready.</p>
-  <a class="btn" href="https://www.aiappadvice.top/" target="_top">Start Free Now</a>
-  <div class="trust"><span>✓ Free plan, no card needed</span><span>✓ Works on phone and computer</span><span>✓ Built for US creators and builders</span></div>
+  <div class="nav"><div class="logo">AI <span>AppAdvice</span></div><div class="lang" id="lang"></div></div>
+  <div class="hr">
+    <div>
+      <div class="gain" id="gain"></div>
+      <h1 data-k="h1"></h1><p data-k="sub"></p>
+      
+      <div class="ticks"><span data-k="t1"></span><span data-k="t2"></span><span data-k="t3"></span></div>
+    </div>
+    <div class="phone"><div class="lnk">🔗 aiappadvice.top</div><div class="scr">▶️</div><div class="chips"><i>#fitness</i><i>#tips</i><i>#usa</i><i>#viral</i></div><p class="cap" data-k="ph"></p><div class="pb" data-k="pub"></div></div>
+  </div>
 </div></header>
+<div class="w"><div class="strip"><span>🛡️ Link Shield</span><span>💳 Apple Pay · Google Pay · Cash App</span><span>🌍 EN · FR · ES · PT · SW · AR</span><span>📱 Phone ready</span></div></div>
 
 <section><div class="w">
-  <h2>Built for people who grow online</h2>
-  <p class="sub">Pick your goal. We give you the tools.</p>
-  <div class="grid">
-    <div class="card"><div class="ic">🎬</div><h3>Content creators</h3><p>Post your YouTube, TikTok, Facebook, Vimeo or Dailymotion link, add optimized hashtags and run a campaign.</p></div>
-    <div class="card"><div class="ic">📱</div><h3>App developers</h3><p>Paste your App Store or Google Play link. Viewers get an Install button on your promoted listing.</p></div>
-    <div class="card"><div class="ic">🤖</div><h3>AI agent builders</h3><p>List your AI agent or website so people can try it and tell you what they need.</p></div>
-    <div class="card"><div class="ic">🔎</div><h3>Website owners</h3><p>Find the short-tail and long-tail keywords your competitors target, plus backlinks to help your SEO.</p></div>
-  </div>
+  <h2 data-k="fq"></h2>
+  <details open><summary data-k="q0"></summary><p data-k="a0"></p></details>
+  <details><summary data-k="q5"></summary><p data-k="a5"></p></details>
+  <div id="xh"></div>
+  <details><summary id="q6"></summary><p id="a6"></p></details>
+  <details><summary data-k="q1"></summary><p data-k="a1"></p></details>
+  <details><summary data-k="q2"></summary><p data-k="a2"></p></details>
+  <details><summary data-k="q3"></summary><p data-k="a3"></p></details>
+  <details><summary data-k="q4"></summary><p data-k="a4"></p></details>
+  <div id="xf"></div>
 </div></section>
 
 <section><div class="w">
-  <h2>How it works</h2>
-  <p class="sub">Three steps. Minutes, not weeks.</p>
-  <div class="grid">
-    <div class="card step"><div class="n">1</div><div><h3>Add your link</h3><p>Paste your video, app, agent or website details.</p></div></div>
-    <div class="card step"><div class="n">2</div><div><h3>Choose your hashtags or keywords</h3><p>Pick the ones that match your audience best.</p></div></div>
-    <div class="card step"><div class="n">3</div><div><h3>Publish and promote</h3><p>Set start and stop dates, or let us run it for 30 days.</p></div></div>
-  </div>
+  <h2 data-k="h2"></h2><p class="sub" data-k="h2s"></p>
+  <div class="pick" id="pick" style="display:none"></div>
+  <div class="three" id="panel"></div>
+  
 </div></section>
 
-<section><div class="w">
-  <h2>Everything in one place</h2>
-  <p class="sub">Create, edit and promote without paying for five different apps.</p>
-  <div class="grid">
-    <div class="card"><h3>Smart camera</h3><p>Set when to start and stop recording.</p></div>
-    <div class="card"><h3>Video editor and reels</h3><p>Trim, add filters and text, and make 30-second reels.</p></div>
-    <div class="card"><h3>Voice and avatar studios</h3><p>Change voices and make talking avatars.</p></div>
-    <div class="card"><h3>Split into clips</h3><p>Turn one video into a series of episodes.</p></div>
-  </div>
+<section><div class="w"><div class="free"><b data-k="free"></b><ul class="fl" id="fl"></ul></div>
 </div></section>
 
-<section id="prices"><div class="w">
-  <h2>Simple, low-cost pricing</h2>
-  <p class="sub">Start free. Pay only for what you need.</p>
-  <div class="grid">
-    <div class="card"><h3>Free</h3><div class="price">$0</div><p>Record, edit, 3 links a month and 3 hashtag suggestions.</p></div>
-    <div class="card pop"><h3>Content Creators</h3><div class="price">$100<small> / year</small></div><p>Unlimited links, campaign dates and all hashtag suggestions.</p></div>
-    <div class="card"><h3>App Developers</h3><div class="price">$150<small> one time</small></div><p>Launch and advertise apps from one store account.</p></div>
-    <div class="card"><h3>AI Agents and Websites</h3><div class="price">$200<small> / year</small></div><p>List your agent or website so people can try it.</p></div>
-    <div class="card"><h3>Go AI</h3><div class="price">$2,500<small> / year</small></div><p>Competitor keywords, AI voice and face tools, backlinks and more.</p></div>
-  </div>
-</div></section>
-
-<section><div class="w">
-  <h2>Questions, answered</h2>
-  <details><summary>Is there really a free plan?</summary><p>Yes. You can record, edit and post up to 3 links a month for free. Free exports carry a small watermark.</p></details>
-  <details><summary>Will I get a set number of views or downloads?</summary><p>No. Results depend on your content, category, audience and timing. We give you the tools to improve your odds, not a promised number.</p></details>
-  <details><summary>Which platforms do you support?</summary><p>YouTube, YouTube Shorts, Facebook, TikTok, Vimeo and Dailymotion links, plus the App Store and Google Play.</p></details>
-  <details><summary>Can I cancel?</summary><p>Yes. See our Terms for plan and refund details.</p></details>
+<section><div class="w"><h2 data-k="paidh"></h2><p class="sub" data-k="paids"></p><div class="three" id="paid"></div>
 </div></section>
 
 <section><div class="w"><div class="cta">
-  <h2>Ready to be found?</h2>
-  <p>Create your free account in under a minute.</p>
-  <a class="btn" href="https://www.aiappadvice.top/" target="_top">Start Free Now</a>
+  <h2 data-k="end" style="color:#fff"></h2><p data-k="ends"></p>
+  <a class="btn go" href="https://www.aiappadvice.top/" target="_top" data-k="cta"></a>
 </div>
-<p class="fine">Results vary and are not guaranteed. Views, downloads, visits and income depend on many factors, including your content quality and market conditions. Prices are in US dollars. <a href="https://www.aiappadvice.top/privacy" target="_top">Privacy</a> · <a href="https://www.aiappadvice.top/terms" target="_top">Terms</a> · <a href="https://www.aiappadvice.top/contact" target="_top">Contact</a></p>
+<p class="fine"><span data-k="fine"></span> <a href="https://www.aiappadvice.top/privacy" target="_top">Privacy</a> · <a href="https://www.aiappadvice.top/terms" target="_top">Terms</a> · <a href="https://www.aiappadvice.top/contact" target="_top">Contact</a></p>
 </div></section>
+<div class="bar"><a class="btn go" id="barbtn" href="https://www.aiappadvice.top/" target="_top" data-k="cta"></a></div>
 
-<div class="bar"><a class="btn" href="https://www.aiappadvice.top/" target="_top">Start Free Now</a></div>
+<script>
+var T={
+en:{h1:"Get more people to see your video, app or website.",sub:"Easy tools. Low cost. Start free. No tech skills needed.",cta:"Start Free Now",t1:"✓ Free to start",t2:"✓ No card needed",t3:"✓ Works on your phone",ph:"My new video",pub:"Publish",
+h2:"What do you want to do?",h2s:"Pick yours. It takes 3 steps.",
+free:"Free plan, $0. Everything below is included:",fl:["Smart camera: record video, take photos, set a start and stop timer","Video editor: trim, speed, filters, templates, text, stickers, logo and screen shapes","Import videos from your device","Auto reels: 30-second portrait reels in one tap","Export and download up to 1080p (small watermark)","3 links a month on the public feed","3 hashtag suggestions","Image editor: filters, crop, text and stickers (small watermark)","Voice studio: voice effects, downloads up to 30 seconds","Avatar studio: 5 characters (small watermark)","Compressor: make photos and videos smaller","Merge videos into one","Split one video into clips","Hide text or objects with a blur box","Link Shield: warns you about unsafe links","Watch trending videos and search by hashtag","6 languages: English, French, Spanish, Portuguese, Swahili and Arabic"],
+paidh:"Paid plans",paids:"Every paid plan removes the watermark and ads, and adds 4K export, all avatars, text to video and full voice downloads.",paid:[{i:"🎬",n:"Content Creators",d:"Unlimited links, campaign dates and all hashtag suggestions.",p:"$100",u:"a year"},{i:"📱",n:"App Developers",d:"Launch and advertise your app with an Install button. One plan per store account.",p:"$150",u:"one time"},{i:"🤖",n:"AI Agents and Websites",d:"List your agent or website so people can try it and reply.",p:"$200",u:"a year"},{i:"🔎",n:"Go AI",d:"Competitor keywords, face and background change, AI voice and two backlinks.",p:"$2,500",u:"a year"}],
+fq:"Questions",q0:"Who are we and what do we do?",a0:"AI AppAdvice is a low-cost tool that helps people get seen online. We help creators get more views on their videos, app makers get more installs, and AI agent and website owners get found. You paste your link, pick your tags or details, and we promote it for you. No tech skills needed.",q5:"How do you help my video, app or website grow?",a5:"Videos and social links: our smart hashtags do the work. We suggest tags that match your video and category, so the right people can find it. Free users get 3 suggestions. Paid members get all of them, plus campaign dates.\n\nWebsites and AI agents: we give you the short-tail and long-tail keywords your competitors target, and the best ones for your own site. Add them to your site, and add backlinks so search engines can find you.\n\nApps: we push your app with paid campaigns and the other methods we use, including paid boosts and backlinks, so people see your Install button.\n\nResults vary. Paid plans follow our refund policy below.",q1:"Is it really free to start?",a1:"Yes. You can record, edit and share 3 links a month for free.",
+q2:"Will I get a set number of views or downloads?",a2:"On the free plan, no. On paid plans, you are covered by our refund policy below. Results depend on your content and your audience.",
+q3:"How do I pay?",a3:"By card, bank, Apple Pay, Google Pay or Cash App. Read our Terms for plan details.",
+q4:"What is the refund policy?",a4:"Paid plans are covered by our refund promise. The target is 100,000 organic views or visits, counted from your campaign start date until your plan ends. We use your platform’s public view count or your own analytics. To qualify, follow every step, use your own content, do not buy views or use bots, keep your content live, and use one account per app store. If the target is not met, ask for a refund within 14 days after your plan ends. We review it within 7 business days. Approved refunds go back to your original payment method within 10 business days. The free plan is not covered.",
+end:"Ready to get seen?",ends:"Make your free account in one minute.",
+fine:"Results vary. Free plan results are not guaranteed. Paid plans follow our Refund Policy. Views, downloads, visits and income depend on many things, such as your content and the market. Prices are in US dollars.",
+tabs:[{i:"🎬",n:"Grow my videos",s:["Paste your video link.","Tap the tags we suggest.","Press Publish."],p:"$100",u:"a year"},
+{i:"📱",n:"Promote my app",s:["Paste your app store link.","Pick a date, or let us pick.","People see an Install button."],p:"$150",u:"one time"},
+{i:"🤖",n:"List my AI agent or website",s:["Paste your link.","Say what it does.","People try it and message you."],p:"$200",u:"a year"}]},
+es:{h1:"Haz que más personas vean tu video, app o sitio web.",sub:"Herramientas fáciles. Bajo costo. Empieza gratis. No necesitas ser experto.",cta:"Empieza gratis",t1:"✓ Gratis para empezar",t2:"✓ Sin tarjeta",t3:"✓ Funciona en tu celular",ph:"Mi nuevo video",pub:"Publicar",
+h2:"¿Qué quieres hacer?",h2s:"Elige el tuyo. Son solo 3 pasos.",
+free:"Plan gratis, $0. Todo esto está incluido:",fl:["Cámara inteligente: graba video, toma fotos, programa inicio y final","Editor de video: recortar, velocidad, filtros, plantillas, texto, stickers, logo y formatos de pantalla","Importa videos desde tu dispositivo","Reels automáticos: reels verticales de 30 segundos con un toque","Exporta y descarga hasta 1080p (con marca de agua pequeña)","3 enlaces al mes en el feed público","3 etiquetas sugeridas","Editor de imágenes: filtros, recorte, texto y stickers (marca de agua pequeña)","Estudio de voz: efectos de voz, descargas de hasta 30 segundos","Estudio de avatares: 5 personajes (marca de agua pequeña)","Compresor: reduce el tamaño de fotos y videos","Unir videos en uno solo","Dividir un video en clips","Ocultar texto u objetos con un cuadro borroso","Link Shield: te avisa de enlaces inseguros","Mira videos en tendencia y busca por etiqueta","6 idiomas: inglés, francés, español, portugués, suajili y árabe"],
+paidh:"Planes de pago",paids:"Todo plan de pago quita la marca de agua y los anuncios, y suma exportación 4K, todos los avatares, texto a video y descargas de voz completas.",paid:[{i:"🎬",n:"Creadores de contenido",d:"Enlaces ilimitados, fechas de campaña y todas las etiquetas sugeridas.",p:"$100",u:"al año"},{i:"📱",n:"Desarrolladores de apps",d:"Lanza y promociona tu app con un botón de Instalar. Un plan por cuenta de tienda.",p:"$150",u:"un solo pago"},{i:"🤖",n:"Agentes de IA y sitios web",d:"Publica tu agente o sitio para que la gente lo pruebe y responda.",p:"$200",u:"al año"},{i:"🔎",n:"Go AI",d:"Palabras clave de la competencia, cambio de cara y fondo, voz con IA y dos backlinks.",p:"$2,500",u:"al año"}],
+fq:"Preguntas",q0:"¿Quiénes somos y qué hacemos?",a0:"AI AppAdvice es una herramienta de bajo costo que ayuda a la gente a que la vean en internet. Ayudamos a los creadores a conseguir más vistas en sus videos, a quienes hacen apps a conseguir más instalaciones, y a los dueños de agentes de IA y sitios web a que los encuentren. Pegas tu enlace, eliges tus etiquetas o datos, y nosotros lo promovemos por ti. No necesitas ser experto.",q5:"¿Cómo ayudan a crecer mi video, app o sitio web?",a5:"Videos y enlaces sociales: nuestras etiquetas inteligentes hacen el trabajo. Sugerimos etiquetas que van con tu video y tu categoría, para que la gente correcta lo encuentre. El plan gratis da 3 sugerencias. Los miembros de pago reciben todas, y fechas de campaña.\n\nSitios web y agentes de IA: te damos las palabras clave cortas y largas que usa tu competencia, y las mejores para tu sitio. Agrégalas a tu sitio y suma enlaces de retroceso (backlinks) para que los buscadores te encuentren.\n\nApps: impulsamos tu app con campañas pagadas y los otros métodos que usamos, incluidos impulsos pagados y backlinks, para que la gente vea tu botón de Instalar.\n\nLos resultados varían. Los planes de pago siguen nuestra política de reembolso de abajo.",q1:"¿De verdad es gratis para empezar?",a1:"Sí. Puedes grabar, editar y compartir 3 enlaces al mes gratis.",
+q2:"¿Me dan un número fijo de vistas o descargas?",a2:"En el plan gratis, no. En los planes de pago, te cubre nuestra política de reembolso de abajo. Los resultados dependen de tu contenido y tu público.",
+q3:"¿Cómo pago?",a3:"Con tarjeta, banco, Apple Pay, Google Pay o Cash App. Lee los Términos para ver los detalles de los planes.",
+q4:"¿Cuál es la política de reembolso?",a4:"Los planes de pago tienen nuestra promesa de reembolso. La meta es 100,000 vistas o visitas orgánicas, contadas desde la fecha de inicio de tu campaña hasta que termine tu plan. Usamos el conteo público de tu plataforma o tus propias estadísticas. Para calificar, sigue todos los pasos, usa tu propio contenido, no compres vistas ni uses bots, mantén tu contenido activo y usa una cuenta por tienda de apps. Si no se cumple la meta, pide el reembolso dentro de los 14 días después de que termine tu plan. Lo revisamos en 7 días hábiles. Los reembolsos aprobados regresan a tu forma de pago original en 10 días hábiles. El plan gratis no está cubierto.",
+end:"¿Listo para que te vean?",ends:"Crea tu cuenta gratis en un minuto.",
+fine:"Los resultados varían. Los resultados del plan gratis no están garantizados. Los planes de pago siguen nuestra Política de Reembolso. Las vistas, descargas, visitas e ingresos dependen de muchos factores, como tu contenido y el mercado. Precios en dólares de EE. UU.",
+tabs:[{i:"🎬",n:"Más vistas a mis videos",s:["Pega el enlace de tu video.","Toca las etiquetas que sugerimos.","Presiona Publicar."],p:"$100",u:"al año"},
+{i:"📱",n:"Promover mi app",s:["Pega el enlace de tu tienda de apps.","Elige una fecha, o nosotros elegimos.","La gente ve un botón de Instalar."],p:"$150",u:"un solo pago"},
+{i:"🤖",n:"Publicar mi agente de IA o sitio web",s:["Pega tu enlace.","Di lo que hace.","La gente lo prueba y te escribe."],p:"$200",u:"al año"}]},fr:{h1:"Faites voir votre vidéo, votre appli ou votre site à plus de monde.",sub:"Des outils simples. Petit prix. Commencez gratuitement. Aucune compétence technique.",cta:"Commencer gratuitement",t1:"✓ Gratuit pour démarrer",t2:"✓ Sans carte bancaire",t3:"✓ Marche sur votre téléphone",ph:"Ma nouvelle vidéo",pub:"Publier",
+h2:"Que voulez-vous faire ?",h2s:"Choisissez le vôtre. Seulement 3 étapes.",
+free:"Offre gratuite, 0 $. Tout ceci est inclus :",fl:["Caméra intelligente : filmez, prenez des photos, réglez le début et la fin","Éditeur vidéo : couper, vitesse, filtres, modèles, texte, stickers, logo et formats d’écran","Importez des vidéos depuis votre appareil","Reels auto : reels verticaux de 30 secondes en un geste","Export et téléchargement jusqu’à 1080p (petit filigrane)","3 liens par mois sur le fil public","3 hashtags suggérés","Éditeur d’images : filtres, recadrage, texte et stickers (petit filigrane)","Studio vocal : effets de voix, téléchargements jusqu’à 30 secondes","Studio d’avatars : 5 personnages (petit filigrane)","Compresseur : réduisez la taille des photos et vidéos","Fusionnez des vidéos en une seule","Découpez une vidéo en clips","Masquez du texte ou des objets avec un flou","Link Shield : vous prévient des liens dangereux","Regardez les vidéos tendance et cherchez par hashtag","6 langues : anglais, français, espagnol, portugais, swahili et arabe"],
+paidh:"Offres payantes",paids:"Chaque offre payante retire le filigrane et les pubs, et ajoute l’export 4K, tous les avatars, le texte en vidéo et les téléchargements vocaux complets.",paid:[{i:"🎬",n:"Créateurs de contenu",d:"Liens illimités, dates de campagne et tous les hashtags suggérés.",p:"$100",u:"par an"},{i:"📱",n:"Développeurs d’applis",d:"Lancez et promouvez votre appli avec un bouton Installer. Une offre par compte de boutique.",p:"$150",u:"paiement unique"},{i:"🤖",n:"Agents IA et sites web",d:"Listez votre agent ou site pour que le public l’essaie et réponde.",p:"$200",u:"par an"},{i:"🔎",n:"Go AI",d:"Mots-clés des concurrents, changement de visage et d’arrière-plan, voix IA et deux backlinks.",p:"$2,500",u:"par an"}],
+fq:"Questions",q0:"Qui sommes-nous et que faisons-nous ?",a0:"AI AppAdvice est un outil à petit prix qui aide à se faire voir en ligne. Nous aidons les créateurs à avoir plus de vues sur leurs vidéos, les créateurs d’applis à avoir plus d’installations, et les propriétaires d’agents IA et de sites web à être trouvés. Vous collez votre lien, choisissez vos hashtags ou vos infos, et nous le promouvons pour vous. Aucune compétence technique.",
+q5:"Comment aidez-vous ma vidéo, mon appli ou mon site à grandir ?",a5:"Vidéos et liens sociaux : nos hashtags intelligents font le travail. Nous suggérons des tags adaptés à votre vidéo et à votre catégorie, pour que les bonnes personnes la trouvent. L’offre gratuite donne 3 suggestions. Les membres payants les ont toutes, avec les dates de campagne.\n\nSites web et agents IA : nous vous donnons les mots-clés courts et longs que ciblent vos concurrents, et les meilleurs pour votre site. Ajoutez-les à votre site, puis ajoutez des backlinks pour que les moteurs de recherche vous trouvent.\n\nApplis : nous poussons votre appli avec des campagnes payantes et nos autres méthodes, dont des boosts payants et des backlinks, pour que le public voie votre bouton Installer.\n\nLes résultats varient. Les offres payantes suivent notre politique de remboursement ci-dessous.",
+q1:"Est-ce vraiment gratuit pour démarrer ?",a1:"Oui. Vous pouvez filmer, monter et partager 3 liens par mois gratuitement.",
+q2:"Aurai-je un nombre fixe de vues ou de téléchargements ?",a2:"Avec l’offre gratuite, non. Avec les offres payantes, la politique de remboursement ci-dessous vous protège. Les résultats dépendent de votre contenu et de votre public.",
+q3:"Comment payer ?",a3:"Par carte, banque, Apple Pay, Google Pay ou Cash App. Lisez nos Conditions pour les détails des offres.",
+q4:"Quelle est la politique de remboursement ?",a4:"Les offres payantes sont couvertes par notre promesse de remboursement. L’objectif est de 100 000 vues ou visites organiques, comptées de la date de début de votre campagne à la fin de votre offre. Nous utilisons le compteur public de votre plateforme ou vos propres statistiques. Pour être éligible, suivez chaque étape, utilisez votre propre contenu, n’achetez pas de vues et n’utilisez pas de robots, gardez votre contenu en ligne et utilisez un compte par boutique d’applis. Si l’objectif n’est pas atteint, demandez le remboursement dans les 14 jours après la fin de votre offre. Nous l’examinons sous 7 jours ouvrés. Les remboursements approuvés reviennent sur votre moyen de paiement d’origine sous 10 jours ouvrés. L’offre gratuite n’est pas couverte.",
+end:"Prêt à être vu ?",ends:"Créez votre compte gratuit en une minute.",
+fine:"Les résultats varient. Les résultats de l’offre gratuite ne sont pas garantis. Les offres payantes suivent notre politique de remboursement. Les vues, téléchargements, visites et revenus dépendent de nombreux facteurs, comme votre contenu et le marché. Prix en dollars américains.",
+tabs:[{i:"🎬",n:"Plus de vues pour mes vidéos",s:["Collez le lien de votre vidéo.","Touchez les hashtags suggérés.","Appuyez sur Publier."]},{i:"📱",n:"Promouvoir mon appli",s:["Collez le lien de votre boutique d’applis.","Choisissez une date, ou nous choisissons.","Le public voit un bouton Installer."]},{i:"🤖",n:"Lister mon agent IA ou mon site",s:["Collez votre lien.","Dites ce qu’il fait.","Le public l’essaie et vous écrit."]}]},
+pt:{h1:"Faça mais pessoas verem seu vídeo, app ou site.",sub:"Ferramentas fáceis. Custo baixo. Comece grátis. Sem precisar ser especialista.",cta:"Comece grátis",t1:"✓ Grátis para começar",t2:"✓ Sem cartão",t3:"✓ Funciona no seu celular",ph:"Meu novo vídeo",pub:"Publicar",
+h2:"O que você quer fazer?",h2s:"Escolha o seu. São só 3 passos.",
+free:"Plano grátis, US$ 0. Tudo isto está incluído:",fl:["Câmera inteligente: grave vídeo, tire fotos, defina início e fim","Editor de vídeo: cortar, velocidade, filtros, modelos, texto, stickers, logo e formatos de tela","Importe vídeos do seu dispositivo","Reels automáticos: reels verticais de 30 segundos com um toque","Exporte e baixe até 1080p (marca d’água pequena)","3 links por mês no feed público","3 hashtags sugeridas","Editor de imagens: filtros, corte, texto e stickers (marca d’água pequena)","Estúdio de voz: efeitos de voz, downloads de até 30 segundos","Estúdio de avatares: 5 personagens (marca d’água pequena)","Compressor: deixe fotos e vídeos menores","Una vídeos em um só","Divida um vídeo em clipes","Oculte texto ou objetos com um desfoque","Link Shield: avisa sobre links inseguros","Veja vídeos em alta e busque por hashtag","6 idiomas: inglês, francês, espanhol, português, suaíli e árabe"],
+paidh:"Planos pagos",paids:"Todo plano pago remove a marca d’água e os anúncios, e adiciona exportação 4K, todos os avatares, texto para vídeo e downloads de voz completos.",paid:[{i:"🎬",n:"Criadores de conteúdo",d:"Links ilimitados, datas de campanha e todas as hashtags sugeridas.",p:"$100",u:"por ano"},{i:"📱",n:"Desenvolvedores de apps",d:"Lance e divulgue seu app com um botão Instalar. Um plano por conta de loja.",p:"$150",u:"pagamento único"},{i:"🤖",n:"Agentes de IA e sites",d:"Liste seu agente ou site para as pessoas testarem e responderem.",p:"$200",u:"por ano"},{i:"🔎",n:"Go AI",d:"Palavras-chave dos concorrentes, troca de rosto e fundo, voz com IA e dois backlinks.",p:"$2,500",u:"por ano"}],
+fq:"Perguntas",q0:"Quem somos e o que fazemos?",a0:"O AI AppAdvice é uma ferramenta de baixo custo que ajuda as pessoas a serem vistas na internet. Ajudamos criadores a ter mais visualizações nos vídeos, quem faz apps a ter mais instalações, e donos de agentes de IA e sites a serem encontrados. Você cola seu link, escolhe suas hashtags ou dados, e nós divulgamos para você. Sem precisar ser especialista.",
+q5:"Como vocês ajudam meu vídeo, app ou site a crescer?",a5:"Vídeos e links sociais: nossas hashtags inteligentes fazem o trabalho. Sugerimos tags que combinam com seu vídeo e sua categoria, para que as pessoas certas o encontrem. O plano grátis dá 3 sugestões. Membros pagos recebem todas, mais datas de campanha.\n\nSites e agentes de IA: damos as palavras-chave curtas e longas que seus concorrentes usam, e as melhores para o seu site. Adicione-as ao site e some backlinks para os buscadores encontrarem você.\n\nApps: impulsionamos seu app com campanhas pagas e os outros métodos que usamos, incluindo impulsos pagos e backlinks, para que as pessoas vejam seu botão Instalar.\n\nOs resultados variam. Os planos pagos seguem nossa política de reembolso abaixo.",
+q1:"É mesmo grátis para começar?",a1:"Sim. Você pode gravar, editar e compartilhar 3 links por mês de graça.",
+q2:"Vou receber um número fixo de visualizações ou downloads?",a2:"No plano grátis, não. Nos planos pagos, a política de reembolso abaixo protege você. Os resultados dependem do seu conteúdo e do seu público.",
+q3:"Como pago?",a3:"Com cartão, banco, Apple Pay, Google Pay ou Cash App. Leia nossos Termos para ver os detalhes dos planos.",
+q4:"Qual é a política de reembolso?",a4:"Os planos pagos têm nossa promessa de reembolso. A meta é 100.000 visualizações ou visitas orgânicas, contadas da data de início da campanha até o fim do plano. Usamos a contagem pública da plataforma ou suas próprias estatísticas. Para ter direito, siga todos os passos, use seu próprio conteúdo, não compre visualizações nem use robôs, mantenha o conteúdo no ar e use uma conta por loja de apps. Se a meta não for atingida, peça o reembolso em até 14 dias após o fim do plano. Analisamos em 7 dias úteis. Reembolsos aprovados voltam à forma de pagamento original em até 10 dias úteis. O plano grátis não é coberto.",
+end:"Pronto para ser visto?",ends:"Crie sua conta grátis em um minuto.",
+fine:"Os resultados variam. Os resultados do plano grátis não são garantidos. Os planos pagos seguem nossa política de reembolso. Visualizações, downloads, visitas e ganhos dependem de muitos fatores, como seu conteúdo e o mercado. Preços em dólares americanos.",
+tabs:[{i:"🎬",n:"Mais visualizações nos meus vídeos",s:["Cole o link do seu vídeo.","Toque nas hashtags sugeridas.","Aperte Publicar."]},{i:"📱",n:"Divulgar meu app",s:["Cole o link da sua loja de apps.","Escolha uma data, ou nós escolhemos.","As pessoas veem um botão Instalar."]},{i:"🤖",n:"Listar meu agente de IA ou site",s:["Cole seu link.","Diga o que ele faz.","As pessoas testam e falam com você."]}]},
+sw:{h1:"Wafanye watu wengi zaidi waone video, programu au tovuti yako.",sub:"Zana rahisi. Gharama ndogo. Anza bure. Huhitaji ujuzi wa teknolojia.",cta:"Anza Bure Sasa",t1:"✓ Bure kuanza",t2:"✓ Hakuna kadi",t3:"✓ Inafanya kazi kwenye simu yako",ph:"Video yangu mpya",pub:"Chapisha",
+h2:"Unataka kufanya nini?",h2s:"Chagua yako. Ni hatua 3 tu.",
+free:"Mpango wa bure, $0. Yote haya yamejumuishwa:",fl:["Kamera janja: rekodi video, piga picha, weka muda wa kuanza na kuacha","Kihariri cha video: kata, kasi, vichujio, violezo, maandishi, stika, nembo na maumbo ya skrini","Ingiza video kutoka kwenye kifaa chako","Reels otomatiki: reels wima za sekunde 30 kwa mguso mmoja","Hamisha na pakua hadi 1080p (alama ndogo ya maji)","Viungo 3 kwa mwezi kwenye ukurasa wa umma","Hashtag 3 zinazopendekezwa","Kihariri cha picha: vichujio, kukata, maandishi na stika (alama ndogo ya maji)","Studio ya sauti: athari za sauti, upakuaji hadi sekunde 30","Studio ya avatar: wahusika 5 (alama ndogo ya maji)","Kibanaji: punguza ukubwa wa picha na video","Unganisha video kuwa moja","Gawa video kuwa klipu","Ficha maandishi au vitu kwa kisanduku cha ukungu","Link Shield: inakuonya kuhusu viungo hatari","Tazama video zinazovuma na utafute kwa hashtag","Lugha 6: Kiingereza, Kifaransa, Kihispania, Kireno, Kiswahili na Kiarabu"],
+paidh:"Mipango ya kulipia",paids:"Kila mpango wa kulipia huondoa alama ya maji na matangazo, na huongeza usafirishaji wa 4K, avatar zote, maandishi-kuwa-video na upakuaji kamili wa sauti.",paid:[{i:"🎬",n:"Waundaji wa maudhui",d:"Viungo bila kikomo, tarehe za kampeni na hashtag zote zinazopendekezwa.",p:"$100",u:"kwa mwaka"},{i:"📱",n:"Wasanidi wa programu",d:"Zindua na utangaze programu yako kwa kitufe cha Sakinisha. Mpango mmoja kwa akaunti moja ya duka.",p:"$150",u:"malipo mara moja"},{i:"🤖",n:"Mawakala wa AI na tovuti",d:"Orodhesha wakala au tovuti yako ili watu wajaribu na wajibu.",p:"$200",u:"kwa mwaka"},{i:"🔎",n:"Go AI",d:"Maneno muhimu ya washindani, kubadilisha uso na mandharinyuma, sauti ya AI na viungo viwili vya backlink.",p:"$2,500",u:"kwa mwaka"}],
+fq:"Maswali",q0:"Sisi ni nani na tunafanya nini?",a0:"AI AppAdvice ni zana ya gharama ndogo inayosaidia watu kuonekana mtandaoni. Tunawasaidia waundaji kupata watazamaji zaidi kwenye video zao, watengenezaji wa programu kupata usakinishaji zaidi, na wamiliki wa mawakala wa AI na tovuti kupatikana. Unabandika kiungo chako, unachagua hashtag au maelezo yako, nasi tunakutangaza. Huhitaji ujuzi wa teknolojia.",
+q5:"Mnasaidiaje video, programu au tovuti yangu ikue?",a5:"Video na viungo vya mitandao ya kijamii: hashtag zetu janja ndizo zinazofanya kazi. Tunapendekeza lebo zinazolingana na video na kategoria yako, ili watu sahihi wakupate. Mpango wa bure hutoa mapendekezo 3. Wanachama wa kulipia hupata yote, pamoja na tarehe za kampeni.\n\nTovuti na mawakala wa AI: tunakupa maneno muhimu mafupi na marefu wanayolenga washindani wako, na yale bora kwa tovuti yako. Yaweke kwenye tovuti yako na uongeze backlink ili injini za utafutaji zikupate.\n\nProgramu: tunaisukuma programu yako kwa kampeni za kulipia na mbinu zetu nyingine, ikiwemo uimarishaji wa kulipia na backlink, ili watu waone kitufe chako cha Sakinisha.\n\nMatokeo hutofautiana. Mipango ya kulipia inafuata sera yetu ya kurejesha pesa hapa chini.",
+q1:"Je, ni bure kweli kuanza?",a1:"Ndiyo. Unaweza kurekodi, kuhariri na kushiriki viungo 3 kwa mwezi bure.",
+q2:"Nitapata idadi maalum ya watazamaji au upakuaji?",a2:"Kwenye mpango wa bure, hapana. Kwenye mipango ya kulipia, sera yetu ya kurejesha pesa hapa chini inakulinda. Matokeo yanategemea maudhui na hadhira yako.",
+q3:"Nalipaje?",a3:"Kwa kadi, benki, Apple Pay, Google Pay au Cash App. Soma Masharti yetu kwa maelezo ya mipango.",
+q4:"Sera ya kurejesha pesa ni ipi?",a4:"Mipango ya kulipia ina ahadi yetu ya kurejesha pesa. Lengo ni watazamaji au wageni 100,000 wa kawaida, wanaohesabiwa tangu tarehe ya kuanza kwa kampeni yako hadi mpango wako uishe. Tunatumia hesabu ya umma ya jukwaa lako au takwimu zako mwenyewe. Ili ustahiki, fuata kila hatua, tumia maudhui yako mwenyewe, usinunue watazamaji wala kutumia roboti, weka maudhui yako hewani, na utumie akaunti moja kwa kila duka la programu. Lengo lisipofikiwa, omba kurejeshewa pesa ndani ya siku 14 baada ya mpango wako kuisha. Tunakagua ndani ya siku 7 za kazi. Marejesho yaliyoidhinishwa hurudi kwenye njia yako ya awali ya malipo ndani ya siku 10 za kazi. Mpango wa bure haujajumuishwa.",
+end:"Uko tayari kuonekana?",ends:"Fungua akaunti yako ya bure kwa dakika moja.",
+fine:"Matokeo hutofautiana. Matokeo ya mpango wa bure hayana uhakika. Mipango ya kulipia inafuata sera yetu ya kurejesha pesa. Watazamaji, upakuaji, wageni na mapato hutegemea mambo mengi, kama maudhui yako na soko. Bei ni kwa dola za Marekani.",
+tabs:[{i:"🎬",n:"Watazamaji zaidi kwa video zangu",s:["Bandika kiungo cha video yako.","Gusa hashtag tunazopendekeza.","Bonyeza Chapisha."]},{i:"📱",n:"Tangaza programu yangu",s:["Bandika kiungo cha duka lako la programu.","Chagua tarehe, au sisi tuchague.","Watu wanaona kitufe cha Sakinisha."]},{i:"🤖",n:"Orodhesha wakala wangu wa AI au tovuti",s:["Bandika kiungo chako.","Eleza inafanya nini.","Watu wanaijaribu na kukuandikia."]}]},
+ar:{h1:"اجعل المزيد من الناس يشاهدون الفيديو أو التطبيق أو الموقع الخاص بك.",sub:"أدوات سهلة. تكلفة قليلة. ابدأ مجانًا. لا تحتاج إلى خبرة تقنية.",cta:"ابدأ مجانًا الآن",t1:"✓ البدء مجاني",t2:"✓ بدون بطاقة",t3:"✓ يعمل على هاتفك",ph:"فيديوي الجديد",pub:"نشر",
+h2:"ماذا تريد أن تفعل؟",h2s:"اختر ما يناسبك. 3 خطوات فقط.",
+free:"الخطة المجانية، 0 دولار. كل هذا مشمول:",fl:["كاميرا ذكية: سجّل فيديو والتقط صورًا وحدد وقت البداية والنهاية","محرر فيديو: قص وسرعة ومرشحات وقوالب ونص وملصقات وشعار وأشكال الشاشة","استيراد الفيديوهات من جهازك","ريلز تلقائي: ريلز عمودي مدته 30 ثانية بلمسة واحدة","تصدير وتنزيل حتى 1080p (علامة مائية صغيرة)","3 روابط شهريًا على الصفحة العامة","3 وسوم مقترحة","محرر الصور: مرشحات وقص ونص وملصقات (علامة مائية صغيرة)","استوديو الصوت: مؤثرات صوتية وتنزيل حتى 30 ثانية","استوديو الشخصيات: 5 شخصيات (علامة مائية صغيرة)","الضاغط: صغّر حجم الصور والفيديوهات","دمج الفيديوهات في فيديو واحد","تقسيم فيديو إلى مقاطع","إخفاء نص أو أشياء بمربع تمويه","Link Shield: ينبهك إلى الروابط غير الآمنة","شاهد الفيديوهات الرائجة وابحث بالوسوم","6 لغات: الإنجليزية والفرنسية والإسبانية والبرتغالية والسواحيلية والعربية"],
+paidh:"الخطط المدفوعة",paids:"كل خطة مدفوعة تزيل العلامة المائية والإعلانات، وتضيف تصدير 4K وجميع الشخصيات والنص إلى فيديو وتنزيل الصوت كاملًا.",paid:[{i:"🎬",n:"صنّاع المحتوى",d:"روابط غير محدودة وتواريخ حملات وجميع الوسوم المقترحة.",p:"$100",u:"في السنة"},{i:"📱",n:"مطورو التطبيقات",d:"أطلق تطبيقك وروّج له بزر التثبيت. خطة واحدة لكل حساب متجر.",p:"$150",u:"دفعة واحدة"},{i:"🤖",n:"وكلاء الذكاء الاصطناعي والمواقع",d:"اعرض وكيلك أو موقعك ليجربه الناس ويردوا عليك.",p:"$200",u:"في السنة"},{i:"🔎",n:"Go AI",d:"كلمات المنافسين المفتاحية وتغيير الوجه والخلفية وصوت بالذكاء الاصطناعي ورابطان خلفيان.",p:"$2,500",u:"في السنة"}],
+fq:"الأسئلة",q0:"من نحن وماذا نفعل؟",a0:"AI AppAdvice أداة منخفضة التكلفة تساعد الناس على الظهور على الإنترنت. نساعد صنّاع المحتوى على زيادة مشاهدات فيديوهاتهم، ومطوري التطبيقات على زيادة التثبيتات، وأصحاب وكلاء الذكاء الاصطناعي والمواقع على أن يجدهم الناس. تلصق رابطك وتختار الوسوم أو التفاصيل، ونحن نروّج لك. لا تحتاج إلى خبرة تقنية.",
+q5:"كيف تساعدون الفيديو أو التطبيق أو الموقع على النمو؟",a5:"الفيديوهات والروابط الاجتماعية: وسومنا الذكية تقوم بالعمل. نقترح وسومًا تناسب الفيديو وفئته ليجده الأشخاص المناسبون. الخطة المجانية تعطي 3 اقتراحات. والأعضاء المدفوعون يحصلون على الكل مع تواريخ الحملات.\n\nالمواقع ووكلاء الذكاء الاصطناعي: نعطيك الكلمات المفتاحية القصيرة والطويلة التي يستهدفها منافسوك، وأفضلها لموقعك. أضفها إلى موقعك وأضف روابط خلفية (backlinks) لتجدك محركات البحث.\n\nالتطبيقات: ندفع تطبيقك بحملات مدفوعة وبطرق أخرى نستخدمها، منها التعزيز المدفوع والروابط الخلفية، ليرى الناس زر التثبيت.\n\nالنتائج تختلف. الخطط المدفوعة تتبع سياسة الاسترداد أدناه.",
+q1:"هل البدء مجاني فعلًا؟",a1:"نعم. يمكنك التسجيل والتحرير ومشاركة 3 روابط شهريًا مجانًا.",
+q2:"هل سأحصل على عدد ثابت من المشاهدات أو التنزيلات؟",a2:"في الخطة المجانية، لا. في الخطط المدفوعة، تحميك سياسة الاسترداد أدناه. النتائج تعتمد على محتواك وجمهورك.",
+q3:"كيف أدفع؟",a3:"بالبطاقة أو البنك أو Apple Pay أو Google Pay أو Cash App. اقرأ شروطنا لمعرفة تفاصيل الخطط.",
+q4:"ما هي سياسة الاسترداد؟",a4:"الخطط المدفوعة مشمولة بوعد الاسترداد. الهدف هو 100,000 مشاهدة أو زيارة عضوية، تُحسب من تاريخ بدء حملتك حتى انتهاء خطتك. نستخدم العدّاد العام للمنصة أو إحصاءاتك الخاصة. للأهلية، اتبع كل الخطوات، واستخدم محتواك الخاص، ولا تشترِ مشاهدات ولا تستخدم روبوتات، وأبقِ المحتوى منشورًا، واستخدم حسابًا واحدًا لكل متجر تطبيقات. إذا لم يتحقق الهدف، اطلب الاسترداد خلال 14 يومًا بعد انتهاء خطتك. نراجع الطلب خلال 7 أيام عمل. وتعود المبالغ المعتمدة إلى وسيلة الدفع الأصلية خلال 10 أيام عمل. الخطة المجانية غير مشمولة.",
+end:"هل أنت مستعد لتُرى؟",ends:"أنشئ حسابك المجاني في دقيقة.",
+fine:"النتائج تختلف. نتائج الخطة المجانية غير مضمونة. الخطط المدفوعة تتبع سياسة الاسترداد. المشاهدات والتنزيلات والزيارات والدخل تعتمد على عوامل كثيرة، مثل محتواك والسوق. الأسعار بالدولار الأمريكي.",
+tabs:[{i:"🎬",n:"مشاهدات أكثر لفيديوهاتي",s:["الصق رابط الفيديو.","المس الوسوم التي نقترحها.","اضغط نشر."]},{i:"📱",n:"الترويج لتطبيقي",s:["الصق رابط متجر التطبيقات.","اختر تاريخًا، أو نختار نحن.","يرى الناس زر التثبيت."]},{i:"🤖",n:"عرض وكيل الذكاء الاصطناعي أو موقعي",s:["الصق رابطك.","اشرح ما يفعله.","يجربه الناس ويراسلونك."]}]}
+
+};
+var G={en:"💰 More eyes can mean more customers, more sales and more income, for a small cost.",fr:"💰 Plus de visibilité peut vouloir dire plus de clients, plus de ventes et plus de revenus, pour un petit coût.",es:"💰 Más visibilidad puede traer más clientes, más ventas y más ingresos, con un costo bajo.",pt:"💰 Mais visibilidade pode trazer mais clientes, mais vendas e mais renda, com custo baixo.",sw:"💰 Kuonekana zaidi kunaweza kuleta wateja zaidi, mauzo zaidi na mapato zaidi, kwa gharama ndogo.",ar:"💰 الظهور الأكبر قد يعني عملاء أكثر ومبيعات أكثر ودخلًا أكبر، بتكلفة صغيرة."};
+var Q6={en:"What do I get for free?",fr:"Qu’est-ce qui est gratuit ?",es:"¿Qué obtengo gratis?",pt:"O que ganho de graça?",sw:"Napata nini bure?",ar:"ماذا أحصل عليه مجانًا؟"};
+var FQX={"en":[["Which devices does it work on?","It works in the browser on your phone or computer, with nothing to download. Tap Install app to add AI AppAdvice to your home screen."],["Will my videos have a watermark?","Free exports carry a small AI AppAdvice watermark. Every paid plan removes the watermark and the ads."],["How long does it take to work?","Growing online is a long-term effort. Free hashtags keep your content relevant but bring few visitors a day, and the effect can take months. Paid plans add campaigns and promotion to help you move faster. Paid members also get relevant backlinks from quality articles in their category, added the natural way and within Google and search engine rules, to help boost organic views. Results vary."],["What export quality do I get?","Free exports and downloads go up to 1080p. Paid plans add 4K export."]],"fr":[["Sur quels appareils ça marche ?","Ça marche dans le navigateur de votre téléphone ou ordinateur, sans rien télécharger. Touchez Installer l’appli pour ajouter AI AppAdvice à votre écran d’accueil."],["Mes vidéos auront-elles un filigrane ?","Les exports gratuits portent un petit filigrane AI AppAdvice. Chaque offre payante retire le filigrane et les pubs."],["Combien de temps faut-il pour que ça marche ?","Grandir en ligne est un travail de longue haleine. Les hashtags gratuits gardent votre contenu pertinent mais amènent peu de visiteurs par jour, et l’effet peut prendre des mois. Les offres payantes ajoutent des campagnes et de la promotion pour aller plus vite. Les membres payants reçoivent aussi des backlinks pertinents depuis des articles de qualité de leur catégorie, ajoutés de façon naturelle et dans le respect des règles de Google et des moteurs de recherche, pour aider à augmenter les vues organiques. Les résultats varient."],["Quelle qualité d’export ai-je ?","Les exports et téléchargements gratuits vont jusqu’à 1080p. Les offres payantes ajoutent l’export 4K."]],"es":[["¿En qué dispositivos funciona?","Funciona en el navegador de tu celular o computadora, sin descargar nada. Toca Instalar app para añadir AI AppAdvice a tu pantalla de inicio."],["¿Mis videos tendrán marca de agua?","Las exportaciones gratis llevan una marca de agua pequeña de AI AppAdvice. Todo plan de pago quita la marca de agua y los anuncios."],["¿Cuánto tarda en funcionar?","Crecer en internet es un trabajo a largo plazo. Las etiquetas gratis mantienen tu contenido relevante pero traen pocos visitantes al día, y el efecto puede tardar meses. Los planes de pago añaden campañas y promoción para ir más rápido. Los miembros de pago también reciben backlinks relevantes desde artículos de calidad de su categoría, añadidos de forma natural y dentro de las reglas de Google y los buscadores, para ayudar a aumentar las vistas orgánicas. Los resultados varían."],["¿Qué calidad de exportación obtengo?","Las exportaciones y descargas gratis llegan hasta 1080p. Los planes de pago añaden exportación 4K."]],"pt":[["Em quais dispositivos funciona?","Funciona no navegador do celular ou do computador, sem baixar nada. Toque em Instalar app para adicionar o AI AppAdvice à tela inicial."],["Meus vídeos terão marca d’água?","As exportações grátis têm uma pequena marca d’água do AI AppAdvice. Todo plano pago remove a marca d’água e os anúncios."],["Quanto tempo leva para funcionar?","Crescer na internet é um esforço de longo prazo. As hashtags grátis mantêm seu conteúdo relevante, mas trazem poucos visitantes por dia, e o efeito pode levar meses. Os planos pagos adicionam campanhas e divulgação para ir mais rápido. Os membros pagos também recebem backlinks relevantes de artigos de qualidade da sua categoria, adicionados de forma natural e dentro das regras do Google e dos buscadores, para ajudar a aumentar as visualizações orgânicas. Os resultados variam."],["Que qualidade de exportação eu recebo?","As exportações e downloads grátis vão até 1080p. Os planos pagos adicionam exportação em 4K."]],"sw":[["Inafanya kazi kwenye vifaa gani?","Inafanya kazi kwenye kivinjari cha simu au kompyuta yako, bila kupakua chochote. Gusa Sakinisha programu ili kuweka AI AppAdvice kwenye skrini yako ya mwanzo."],["Je, video zangu zitakuwa na alama ya maji?","Video za bure zina alama ndogo ya maji ya AI AppAdvice. Kila mpango wa kulipia huondoa alama ya maji na matangazo."],["Inachukua muda gani kufanya kazi?","Kukua mtandaoni ni juhudi ya muda mrefu. Hashtag za bure huweka maudhui yako yakiwa muhimu lakini huleta wageni wachache kwa siku, na matokeo yanaweza kuchukua miezi. Mipango ya kulipia huongeza kampeni na utangazaji ili uende haraka. Wanachama wa kulipia pia hupata backlink zinazofaa kutoka kwa makala bora za kategoria yao, zinazowekwa kwa njia ya asili na kwa kufuata sheria za Google na injini za utafutaji, kusaidia kuongeza watazamaji wa kawaida. Matokeo hutofautiana."],["Napata ubora gani wa usafirishaji?","Usafirishaji na upakuaji wa bure hufika hadi 1080p. Mipango ya kulipia huongeza usafirishaji wa 4K."]],"ar":[["على أي الأجهزة يعمل؟","يعمل في متصفح هاتفك أو حاسوبك دون تنزيل أي شيء. المس تثبيت التطبيق لإضافة AI AppAdvice إلى شاشتك الرئيسية."],["هل سيكون على فيديوهاتي علامة مائية؟","التصدير المجاني يحمل علامة مائية صغيرة من AI AppAdvice. كل خطة مدفوعة تزيل العلامة المائية والإعلانات."],["كم يستغرق ظهور النتائج؟","النمو على الإنترنت جهد طويل المدى. الوسوم المجانية تُبقي محتواك مناسبًا لكنها تجلب زوارًا قليلين يوميًا، وقد يستغرق الأثر شهورًا. الخطط المدفوعة تضيف حملات وترويجًا لتتحرك أسرع. ويحصل الأعضاء المدفوعون أيضًا على روابط خلفية ملائمة من مقالات عالية الجودة في فئتهم، تُضاف بطريقة طبيعية وضمن قواعد جوجل ومحركات البحث، للمساعدة في زيادة المشاهدات العضوية. النتائج تختلف."],["ما جودة التصدير التي أحصل عليها؟","التصدير والتنزيل المجانيان حتى 1080p. الخطط المدفوعة تضيف تصدير 4K."]]};
+var FQP={en:["What do paid plans add for faster results?","Social videos and links: you get all the hashtag suggestions, not just 3, for faster organic reach.\n\nWebsites and AI agents: you get short-tail and long-tail keywords and backlinks for faster organic search.\n\nResults vary."],fr:["Qu’ajoutent les offres payantes pour aller plus vite ?","Vidéos et liens sociaux : vous avez tous les hashtags suggérés, pas seulement 3, pour une portée organique plus rapide.\n\nSites web et agents IA : vous avez les mots-clés courts et longs et des backlinks pour un référencement organique plus rapide.\n\nLes résultats varient."],es:["¿Qué añaden los planes de pago para ir más rápido?","Videos y enlaces sociales: recibes todas las etiquetas sugeridas, no solo 3, para un alcance orgánico más rápido.\n\nSitios web y agentes de IA: recibes palabras clave cortas y largas y backlinks para una búsqueda orgánica más rápida.\n\nLos resultados varían."],pt:["O que os planos pagos adicionam para ir mais rápido?","Vídeos e links sociais: você recebe todas as hashtags sugeridas, não só 3, para um alcance orgânico mais rápido.\n\nSites e agentes de IA: você recebe palavras-chave curtas e longas e backlinks para uma busca orgânica mais rápida.\n\nOs resultados variam."],sw:["Mipango ya kulipia inaongeza nini ili kwenda haraka?","Video na viungo vya mitandao ya kijamii: unapata hashtag zote zinazopendekezwa, si 3 tu, kwa ufikiaji wa kawaida wa haraka zaidi.\n\nTovuti na mawakala wa AI: unapata maneno muhimu mafupi na marefu na backlink kwa utafutaji wa kawaida wa haraka zaidi.\n\nMatokeo hutofautiana."],ar:["ماذا تضيف الخطط المدفوعة لنتائج أسرع؟","الفيديوهات والروابط الاجتماعية: تحصل على جميع الوسوم المقترحة، وليس 3 فقط، لوصول عضوي أسرع.\n\nالمواقع ووكلاء الذكاء الاصطناعي: تحصل على كلمات مفتاحية قصيرة وطويلة وروابط خلفية لبحث عضوي أسرع.\n\nالنتائج تختلف."]};
+var L='en',cur=0;
+function draw(){
+ var t=T[L];
+ document.documentElement.lang=L;document.documentElement.dir=(L==='ar'?'rtl':'ltr');
+ document.querySelectorAll('[data-k]').forEach(function(e){e.textContent=t[e.dataset.k]});
+ document.getElementById('pick').innerHTML=t.tabs.map(function(x,i){return'<button data-i="'+i+'" class="'+(i===cur?'on':'')+'"><span>'+x.i+'</span>'+x.n+'</button>'}).join('');
+ var fx=function(x){return'<details><summary>'+x[0]+'</summary><p>'+x[1]+'</p></details>'};document.getElementById('xh').innerHTML=fx(FQX[L][2])+fx(FQP[L]);document.getElementById('xf').innerHTML=FQX[L].filter(function(x,i){return i!==2}).map(fx).join('');
+ bar();document.getElementById('gain').textContent=G[L];document.getElementById('q6').textContent=Q6[L];document.getElementById('a6').textContent=t.fl.map(function(x){return'✓ '+x}).join('\n');
+ document.getElementById('fl').innerHTML=t.fl.map(function(x){return'<li>✓ '+x+'</li>'}).join('');
+ var c=t.tabs[cur];
+ document.getElementById('panel').innerHTML=t.tabs.map(function(c){return'<div class="opt"><div class="ic">'+c.i+'</div><h3>'+c.n+'</h3>'+c.s.map(function(s,i){return'<div class="st"><div class="n">'+(i+1)+'</div><div>'+s+'</div></div>'}).join('')+'<a class="btn" href="https://www.aiappadvice.top/" target="_top">'+t.cta+'</a></div>'}).join('');
+ document.getElementById('paid').innerHTML=t.paid.map(function(x){return'<div class="opt"><div class="ic">'+x.i+'</div><h3>'+x.n+'</h3><p style="margin:0 0 6px;color:var(--muted)">'+x.d+'</p><div class="pr"><div><b>'+x.p+'</b> <small>'+x.u+'</small></div></div><a class="btn" href="https://www.aiappadvice.top/" target="_top">'+t.cta+'</a></div>'}).join('');
+ document.getElementById('lang').innerHTML=[['en','EN'],['fr','FR'],['es','ES'],['pt','PT'],['sw','SW'],['ar','AR']].map(function(x){return'<button data-l="'+x[0]+'" class="'+(L===x[0]?'on':'')+'">'+x[1]+'</button>'}).join(' ');
+}
+document.getElementById('pick').addEventListener('click',function(e){var b=e.target.closest('button');if(b){cur=+b.dataset.i;draw()}});
+document.getElementById('lang').addEventListener('click',function(e){var b=e.target.closest('button');if(b){L=b.dataset.l;draw()}});
+var MORE={en:"More",fr:"Plus",es:"Más",pt:"Mais",sw:"Zaidi",ar:"المزيد"};
+var SKIP={en:"Skip",fr:"Passer",es:"Omitir",pt:"Pular",sw:"Ruka",ar:"تخطّ"};
+function bar(){var b=document.getElementById('barbtn');var end=(window.innerHeight+window.scrollY)>=document.documentElement.scrollHeight-60;b.textContent=end?MORE[L]:SKIP[L]}
+window.addEventListener('scroll',bar,{passive:true});
+draw();
+</script>
 </body>
 </html>
